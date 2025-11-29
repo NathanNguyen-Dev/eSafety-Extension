@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sentinel-State Login</title>
+  <style>
+    body { width: 300px; padding: 20px; font-family: sans-serif; }
+    input { width: 100%; margin-bottom: 10px; padding: 8px; box-sizing: border-box; }
+    button { width: 100%; padding: 10px; background-color: #007bff; color: white; border: none; cursor: pointer; }
+    button:hover { background-color: #0056b3; }
+    #status { margin-top: 10px; color: green; display: none; }
+    #error { margin-top: 10px; color: red; display: none; }
+  </style>
+</head>
+<body>
+  <h2>Sentinel-State</h2>
+  <div id="login-form">
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <button id="login-btn">Login</button>
+  </div>
+  <div id="status">Logged in! Token saved.</div>
+  <div id="error"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
